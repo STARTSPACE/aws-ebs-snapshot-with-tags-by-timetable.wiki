@@ -1,5 +1,5 @@
 ### ВНИМАНИЕ!
-Данный порядок установки предполагает, что Вы настраиваете **задания для инстанций из одного региона**. Если Вам необходимо управлять инстанциями из разных регионов, то смотрите [FAQ Ru](https://github.com/STARTSPACE/aws-ec2-start-stop-reboot-by-timetable/wiki/FAQ-Ru).
+Данный порядок установки предполагает, что Вы настраиваете **задания для инстанций из одного региона**. Если Вам необходимо управлять инстанциями из разных регионов, то смотрите [FAQ Ru](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/FAQ-Ru).
 
 Средствами [Консоли AWS](http://aws.amazon.com/ru/console/) или AWS CLI создайте инстанцию с операционной системой Ubuntu 14.04 (LTS). Подключиться к ней можно с использованием PuTTY или MobaXterm. Более подробно можно почитать на портале документации AWS, [Connect to Your Instance] (http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-connect-to-instance-linux.html)
 
@@ -60,7 +60,7 @@ $ sudo apt-get install git
 
 Создаем рабочие директории
 ```
-$ mkdir ~/aws && mkdir ~/aws/automation && mkdir ~/tmp
+$ mkdir ~/aws && mkdir ~/aws/snapshot && mkdir ~/tmp
 ```
 
 Создаем директорию для логов
@@ -70,7 +70,7 @@ $ sudo mkdir /awslog
 
 Создаем файл логов
 ```
-$ sudo touch /awslog/automation-instances.log
+$ sudo touch /awslog/ebs-snapshot.log
 ```
 
 Назначаем для директории логов права доступа
@@ -80,12 +80,12 @@ $ sudo chmod -R 777 /awslog
 
 Устанавливаем комплект скриптов
 ```
-$ git clone https://github.com/STARTSPACE/aws-ec2-start-stop-reboot-by-timetable.git ~/aws/automation
+$ git clone https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable.git ~/aws/snapshot
 ```
 
 Устанавливаем права на исполнение файлов
 ```
-$ find ~/aws/automation -type f -exec chmod +x {} \;
+$ find ~/aws/snapshot -type f -exec chmod +x {} \;
 ```
 
 Устанавливаем правильный часовой пояс (мы используем московское время)
@@ -100,7 +100,7 @@ $ crontab -e
 
 Импортируем задания для CRON
 ```
-$ crontab ~/aws/automation/import-cron-jobs-combined.sh
+$ crontab ~/aws/snapshot/import-cron-jobs-combined.sh
 ```
 
 **На этом установка завершена**
