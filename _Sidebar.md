@@ -4,7 +4,7 @@
 * [Installation on RPM Linux](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/Installation-on-RPM-Linux)
 * [Installation on DEB Linux](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/Installation-on-DEB-Linux)
 * [Setting a schedule](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/Setting-a-schedule)
-* [FAQ En](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/FAQ-En
+* [FAQ En](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/FAQ-En)
 * [Installing updates](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/Installing-updates)
 * [Installing POSTFIX](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/Installing-POSTFIX)
 * [Full package of scripts](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/Full-package-of-scripts)
