@@ -1,8 +1,8 @@
 The architecture of a technical solution looks as follows:
 * the ```TEMPLATES``` folder contains files templates
-* the ```days-03``` contains backup scripts with a period of storage of copies 3 days
-* the ```days-05``` folder contains backup scripts with a period of storage of copies of 5 days
-* the ```days-07``` folder contains backup scripts with a period of storage of copies of 7 days
+* the ```days-03``` folder contains backup scripts with a period of storage copies for 3 days
+* the ```days-05``` folder contains backup scripts with a period of storage copies for 5 days
+* the ```days-07``` folder contains backup scripts with a period of storage copies for 7 days
 
 Архитектура технического решения выглядит следующим образом:
 * папка ```TEMPLATES``` содержит файлы-шаблоны
