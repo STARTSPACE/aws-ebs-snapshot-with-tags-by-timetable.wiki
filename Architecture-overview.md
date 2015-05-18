@@ -1,1 +1,23 @@
-![Under construction](https://www.startspace.ru/under_construction.png)
+The architecture of a technical solution looks as follows:
+* the ```TEMPLATES``` folder contains files templates
+* the ```days-03``` contains backup scripts with a period of storage of copies 3 days
+* the ```days-05``` folder contains backup scripts with a period of storage of copies of 5 days
+* the ```days-07``` folder contains backup scripts with a period of storage of copies of 7 days
+
+Архитектура технического решения выглядит следующим образом:
+* папка ```TEMPLATES``` содержит файлы-шаблоны
+* папка ```days-03``` содержит скрипты резервного копирования со сроком хранения копий 3 дня
+* папка ```days-05``` содержит скрипты резервного копирования со сроком хранения копий 5 дней
+* папка ```days-07``` содержит скрипты резервного копирования со сроком хранения копий 7 дней
+
+Внутри каждой из папок есть дополнительные папки:
+- ```ad``` - ALL DAYS - скрипты, которые запускаются ежедневно
+- ```wd``` - WORK DAYS - скрипты, которые запускаются по рабочим дням (понедельник - пятница)
+
+*Под РАБОЧИМИ ДНЯМИ подразумеваются обычные рабочие дни, без учета праздничных дней.*
+
+Файл ```import-cron-jobs-combined.sh``` содержит полный комплект расписаний для исполнения всех заданий CRON по резервному копированию EBS дисков. Расписание сформировано таким образом, что задания выполняются каждый час, например в 12.00, 13.00, 14.00 и т.д. Расписание покрывает полные сутки, 7 дней в неделю. Данный файл предназначен для импорта (см. [Установка на RPM Linux](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BD%D0%B0-RPM-Linux) и [Установка на DEB Linux](https://github.com/STARTSPACE/aws-ebs-snapshot-with-tags-by-timetable/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BD%D0%B0-DEB-Linux))
+
+Файл ```import-cron-jobs-combined-3-in-1.sh``` содержит полный комплект расписаний для исполнения всех заданий CRON по по всем трем комплектам скриптов - данный комплект и дополнительно задания для [Запуска, остановки и перезапуска инстанций AWS по расписанию](https://github.com/STARTSPACE/aws-ec2-start-stop-reboot-by-timetable) и [Доступа к службам на инстанциях AWS по расписанию](https://github.com/STARTSPACE/aws-access-to-ec2-by-timetable). Расписание сформировано таким образом, что задания выполняются каждый час, например в 12.00, 13.00, 14.00 и т.д. Расписание покрывает полные сутки, 7 дней в неделю. Данный файл предназначен для импорта (см. [Полный пакет скриптов](https://github.com/STARTSPACE/aws-ec2-start-stop-reboot-by-timetable/wiki/%D0%9F%D0%BE%D0%BB%D0%BD%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%B2))
+
+Файл ```aws-ec2-start-stop-reboot-by-timetable.md5``` содержит MD5 Checksum всех скриптов и критически значимых файлов текущей версии.
